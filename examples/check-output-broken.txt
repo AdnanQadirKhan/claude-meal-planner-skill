@@ -1,0 +1,8 @@
+PASS  7 different dinners, no repeats
+FAIL  ALLERGY (tree nuts) in Monday: Mild chicken fajita rice bowls: almond
+FAIL  ALLERGY (tree nuts) in grocery item "pesto": pesto
+FAIL  AVOIDED FOOD (mushrooms) in Tuesday: Spaghetti with meat sauce with mushrooms
+FAIL  BUDGET: estimated 168.50 is over the 160.00 limit
+FAIL  TIME: Wednesday takes 55 min (limit 30)
+FAIL  MISSING from grocery list: almond butter
+6 CHECK(S) FAILED

@@ -1,0 +1,7 @@
+PASS  No allergens (tree nuts, peanuts) in any meal or grocery item
+PASS  No avoided foods (mushrooms, spicy food)
+PASS  Grocery estimate 138.50 is within the 160.00 budget
+PASS  All weeknight dinners take 30 minutes or less
+PASS  7 different dinners, no repeats
+PASS  Every ingredient is on the grocery list or in the pantry
+ALL CHECKS PASSED
